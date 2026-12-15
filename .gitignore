@@ -1,0 +1,15 @@
+# Large geodata files
+*.tif
+*.tiff
+*.zip
+data/
+
+# Secrets and credentials
+.env
+*.key
+credentials.json
+
+# system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
